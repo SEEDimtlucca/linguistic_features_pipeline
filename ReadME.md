@@ -22,7 +22,7 @@ Contains all the experimental data:
 
 - **\nlp_pipeline**
 Python modules that implement the feature extraction:
-    - `processor.py`: Processes a single text file using the Stanza NLP pipeline and extracts the following linguistic features: *sentence ID, token, lemma, PoS, dependency relation, head, constituency (if available),cleaned token/lemma, AoA (age of acquisition), and SUBTLEX-IT frequency*. For each text file, a .*json* fileis created, it contains aggregated statistics for the whole text, including:
+    - `processor.py`: Processes a single text file using the Stanza NLP pipeline and extracts the following linguistic features: *sentence ID, token, lemma, PoS, dependency relation, head, constituency (if available),cleaned token/lemma, AoA (age of acquisition), and SUBTLEX-IT frequency*. For each text file, a .*json* file is created, it contains aggregated statistics for the whole text, including:
     *number of tokens, sentences, lemmas, and types, type-token ratio (TTR), average sentence length, frequency statistics (Zipf mean ± std, % of rare words), Gulpease readability index, distribution of PoS categories(function vs content words, verbs, adjectives, nouns), top 20 most frequent lemmas, top 10 most frequent bigrams.*
     For each input file, a dedicated subfolder is created (named after the file, e.g. '01_03') 
     where all outputs are saved.
